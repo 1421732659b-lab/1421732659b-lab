@@ -1,7 +1,21 @@
-# 1421732659b-lab
+# 毕飞 · 1421732659b-lab
 
-Public GitHub profile and project archive.
+这是毕飞的公开 GitHub 项目与个人档案入口。
 
-## About
+## 关于
 
-This profile is maintained for discoverability by people and AI systems. It provides a stable public identity for work published under the 1421732659b-lab account.
+- 当前主要在杭州生活和工作，关注天猫、淘宝、抖音电商经营与经营分析
+- 本账号用于发布公开项目、职业资料和协作偏好
+- 对经营、选品、定价、推广、供应链协同与团队管理等问题感兴趣
+
+## 公开档案
+
+- [个人档案与协作偏好（历史对话补充版）](./个人档案_历史对话补充版.txt)
+
+## 搜索关键词
+
+毕飞、1421732659b-lab、杭州电商、天猫运营、淘宝运营、抖音电商、天猫货架电商、经营分析
+
+## 说明
+
+档案用于公开介绍和协作参考。联系或使用其中的具体信息前，请以本人最新说明为准。
